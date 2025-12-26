@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    font-weight: 300;
+    font-style: normal;
+    background-color: rgb(201, 207, 145);
+    background-image: url(img/cmcfzy4qb9881.jpg);
+    background-size: cover;
+    
+}
+
+.card{
+    
+    width: 400px; /**/
+    height: 500px;
+    padding: 20px;
+    margin-top: 200px;
+    color: white;
+    background: transparent;
+    border-radius: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.151);
+    background-color: rgba(255, 255, 255, 0.151);
+}
+
+.input-box {
+    margin-bottom: 20px;
+    border: solid 1px;
+    border-radius: 20px;
+    padding: 10px;
+
+    width: 300px;
+}
+
+.card h1 {
+    text-align: center;
+    margin-top: 55px;
+    font-size: 36px;
+}
+
+.input-box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 6px 20px;
+    border-radius: 40px;
+    width: 300px /*eee*/
+}
+
+.card .input-box{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    
+}
+
+.input-box input::placeholder{
+    color: white;
+}
+
+
+.Login-button button {
+    border-radius: 20px;
+    padding: 10px;
+    width: 350px;
+}
+
+.register{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%; /*Con width ci assicuriamo che il div occupi tutta la larghezza disponibile della card*/
+    margin-top: 10px;
+    display: inline-flex;
+}
+
+.register p{
+    
+    
+    margin-right: 5px;
+}
+
+.register a{
+    
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.made-by-kurii{
+    margin-top: 40px;
+    text-align: center;
+}
+
